@@ -33,6 +33,6 @@ export const projects = [
       "Vite",
     ],
     github: "https://github.com/OliveiraRai/ecommerce-api",
-    url: "https://freechat-virid.vercel.app/",
+    url: "https://gamer-store-taupe.vercel.app/",
   },
 ];
