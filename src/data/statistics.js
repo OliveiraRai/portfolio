@@ -1,5 +1,5 @@
 import { projects } from "./projects";
-import { technologies } from "./technologies"
+import { technologies } from "./technologies";
 
 tech_in_use = technologies.length
 concluded_projects = projects.length
